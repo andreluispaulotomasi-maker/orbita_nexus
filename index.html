@@ -780,7 +780,10 @@
                 <span class="font-extrabold text-white">ORBITA NEXUS</span>
                 <span>— TECNOLOGIA • AUTOMAÇÃO • CRESCIMENTO</span>
             </div>
-            <p>&copy; 2026 Orbita Nexus. Todos os direitos reservados.</p>
+            <div class="flex flex-col sm:flex-row items-center gap-3 sm:gap-6">
+                <p>&copy; 2026 Orbita Nexus. Todos os direitos reservados.</p>
+                <button type="button" onclick="openCookieBanner()" class="underline underline-offset-2 hover:text-white transition-colors">Preferências de cookies</button>
+            </div>
         </div>
     </footer>
 
@@ -815,6 +818,28 @@
                     <i class="fa-brands fa-whatsapp text-xl"></i>
                     <span>Iniciar Conversa Agora</span>
                 </a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- COOKIE CONSENT BANNER (LGPD) -->
+    <div id="cookieBanner" role="dialog" aria-live="polite" aria-label="Aviso de cookies" class="hidden fixed bottom-4 left-4 right-4 sm:left-6 sm:right-auto sm:max-w-md z-[60]">
+        <div class="glass-card rounded-2xl p-5 shadow-2xl border border-white/10">
+            <div class="flex items-start gap-3">
+                <div class="w-10 h-10 shrink-0 rounded-xl bg-brand-coral/15 text-brand-coral flex items-center justify-center text-lg">
+                    <i class="fa-solid fa-cookie-bite"></i>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold text-white">Sua privacidade importa</h3>
+                    <p class="mt-1 text-xs leading-relaxed text-brand-grayText">
+                        Usamos cookies essenciais para o site funcionar e, com a sua autorização, cookies de medição para entender como ele é usado e melhorá-lo. Você pode aceitar ou recusar os não essenciais e mudar de ideia quando quiser, em &ldquo;Preferências de cookies&rdquo; no rodapé.
+                    </p>
+                </div>
+            </div>
+            <div class="mt-4 flex flex-col-reverse sm:flex-row gap-2">
+                <button type="button" onclick="setCookieConsent('essential')" class="flex-1 px-4 py-2.5 rounded-xl border border-white/15 text-white text-sm font-semibold hover:bg-white/5 transition-colors">Só essenciais</button>
+                <button type="button" onclick="setCookieConsent('all')" class="flex-1 px-4 py-2.5 rounded-xl bg-brand-coral hover:bg-brand-coralHover text-brand-dark text-sm font-bold transition-colors">Aceitar todos</button>
             </div>
         </div>
     </div>
@@ -873,6 +898,36 @@
             window.open(finalUrl, '_blank');
             closeWhatsAppModal();
         }
+
+        // Cookie consent (LGPD)
+        const COOKIE_KEY = 'orbita_cookie_consent';
+
+        function getCookieConsent() {
+            try { return localStorage.getItem(COOKIE_KEY); } catch (e) { return null; }
+        }
+
+        function openCookieBanner() {
+            document.getElementById('cookieBanner').classList.remove('hidden');
+        }
+
+        function setCookieConsent(choice) {
+            try { localStorage.setItem(COOKIE_KEY, choice); } catch (e) {}
+            document.getElementById('cookieBanner').classList.add('hidden');
+            applyCookieConsent(choice);
+        }
+
+        // Ponto de integração: ative aqui scripts de medição/marketing
+        // (Google Analytics, Meta Pixel etc.) somente quando choice === 'all'.
+        function applyCookieConsent(choice) {
+            if (choice === 'all') {
+                // ex.: loadAnalytics();
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const saved = getCookieConsent();
+            if (saved) { applyCookieConsent(saved); } else { openCookieBanner(); }
+        });
 
         // Animated Background Canvas (Network / Connected Nodes Effect)
         window.onload = function () {
