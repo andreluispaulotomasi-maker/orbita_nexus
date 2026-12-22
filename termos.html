@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Termos e condições de uso do site da Orbita Nexus.">
+    <title>Termos e Condições — ORBITA NEXUS</title>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#131B23',
+                            card: '#1B2733',
+                            navy: '#253542',
+                            coral: '#DD7410',
+                            coralHover: '#C4650C',
+                            cyan: '#E2A820',
+                            purple: '#8FA3B5',
+                            green: '#F2B84B',
+                            grayText: '#A9B4BF'
+                        },
+                        wa: '#00E676'
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+                    },
+                    boxShadow: {
+                        'glow-coral': '0 0 35px -5px rgba(221, 116, 16, 0.35)',
+                        'glow-cyan': '0 0 35px -5px rgba(226, 168, 32, 0.3)',
+                        'glow-purple': '0 0 35px -5px rgba(143, 163, 181, 0.25)'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom animations & fine tuning */
+        body {
+            background-color: #131B23;
+            color: #FFFFFF;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .glass-card {
+            background: rgba(27, 39, 51, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card-hover:hover {
+            border-color: rgba(221, 116, 16, 0.45);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px -10px rgba(221, 116, 16, 0.2);
+        }
+
+        .gradient-text-coral {
+            background: linear-gradient(135deg, #FFFFFF 0%, #DD7410 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gradient-text-cyan {
+            background: linear-gradient(135deg, #FFFFFF 30%, #E2A820 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Pulse glow animation */
+        @keyframes pulseGlow {
+            0%, 100% { opacity: 0.4; transform: scale(1); }
+            50% { opacity: 0.7; transform: scale(1.08); }
+        }
+
+        .animate-pulse-glow {
+            animation: pulseGlow 8s infinite ease-in-out;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #131B23;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #253542;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #DD7410;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-coral selection:text-brand-dark relative">
+    <header class="sticky top-0 z-50 backdrop-blur-xl bg-brand-dark/80 border-b border-white/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-cyan to-brand-coral flex items-center justify-center text-white shadow-glow-coral group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-network-wired text-lg"></i>
+                </div>
+                <span class="font-extrabold text-xl tracking-wider text-white">ORBITA<span class="text-brand-coral">NEXUS</span></span>
+            </a>
+            <a href="index.html" class="text-sm font-medium text-brand-grayText hover:text-white transition-colors flex items-center gap-2"><i class="fa-solid fa-arrow-left"></i> Voltar ao site</a>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 py-12 md:py-16">
+        <h1 class="text-3xl md:text-4xl font-extrabold text-white">Termos e Condições</h1>
+        <p class="mt-2 text-sm text-brand-grayText">Última atualização: 22 de dezembro de 2026</p>
+        <div class="mt-10 space-y-8 text-brand-grayText leading-relaxed [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-white [&_h2]:mb-3 [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-1.5 [&_a]:text-brand-cyan [&_a]:underline [&_strong]:text-white">
+
+            <section><p>Ao acessar e usar este site, você concorda com os Termos e Condições abaixo. Se não concordar, pedimos que não utilize o site.</p></section>
+
+            <section><h2>1. Sobre o site</h2>
+            <p>Este site, da <strong>Orbita Nexus</strong>, tem caráter informativo e apresenta nossas soluções em tecnologia, automação e crescimento digital, como landing pages, CRM, automações e sistemas personalizados.</p></section>
+
+            <section><h2>2. Serviços e contratação</h2>
+            <p>As informações do site não são uma oferta nem um contrato. Cada serviço é contratado separadamente, após conversa com você, mediante proposta ou contrato com escopo, prazo, valor e condições próprios. Em caso de divergência, vale o que estiver na proposta ou no contrato assinado.</p></section>
+
+            <section><h2>3. Uso adequado</h2>
+            <p>Você se compromete a usar o site de boa-fé e de acordo com a lei. Não é permitido:</p>
+            <ul>
+                <li>tentar acessar áreas restritas, prejudicar o funcionamento do site ou burlar medidas de segurança;</li>
+                <li>usar o site para enviar conteúdo ilícito, ofensivo ou que viole direitos de terceiros;</li>
+                <li>copiar o site de forma automatizada ou usá-lo para fins ilegais.</li>
+            </ul></section>
+
+            <section><h2>4. Propriedade intelectual</h2>
+            <p>Os textos, o design, a marca, o logotipo e os demais conteúdos do site pertencem à Orbita Nexus ou são usados com autorização. É proibido copiar, reproduzir ou distribuir esses conteúdos sem permissão prévia por escrito.</p></section>
+
+            <section><h2>5. Ausência de garantia de resultados</h2>
+            <p>Buscamos manter as informações corretas e atualizadas, mas o site é oferecido &ldquo;como está&rdquo;. Os resultados mencionados, como mais organização, economia de tempo e mais oportunidades de venda, são objetivos e dependem de fatores como o seu negócio, o mercado e a forma de uso das soluções. Não prometemos resultados específicos.</p></section>
+
+            <section><h2>6. Limitação de responsabilidade</h2>
+            <p>Dentro dos limites da lei, a Orbita Nexus não responde por indisponibilidades temporárias do site, falhas de internet ou de serviços de terceiros, nem por danos decorrentes do uso indevido do site. Isso não afasta os direitos que o Código de Defesa do Consumidor garante a você.</p></section>
+
+            <section><h2>7. Links e serviços de terceiros</h2>
+            <p>O site pode conter links para serviços de terceiros, como o WhatsApp. Esses serviços têm termos e políticas próprios, e não temos controle sobre eles.</p></section>
+
+            <section><h2>8. Privacidade e cookies</h2>
+            <p>O tratamento de dados pessoais segue a nossa <a href="privacidade.html">Política de Privacidade</a>.</p></section>
+
+            <section><h2>9. Alterações</h2>
+            <p>Podemos alterar estes Termos a qualquer momento. A versão atualizada fica publicada nesta página, com a data da última atualização no topo. O uso do site depois da alteração significa que você concorda com a nova versão.</p></section>
+
+            <section><h2>10. Lei aplicável e contato</h2>
+            <p>Estes Termos são regidos pelas leis do Brasil. Fica eleito o foro da comarca do domicílio do consumidor, quando se tratar de relação de consumo, ou o foro da comarca da sede da Orbita Nexus, nos demais casos. Dúvidas? Fale conosco pelo <a href="https://wa.me/5554920008920?text=Gostaria%20de%20conversar%20sobre%20as%20solu%C3%A7%C3%B5es%20da%20Orbita%20Nexus" target="_blank" rel="noopener noreferrer">WhatsApp +55 54 92000-8920</a>.</p></section>
+
+        </div>
+    </main>
+
+    <footer class="bg-brand-dark border-t border-white/5 py-8 text-xs text-brand-grayText">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 Orbita Nexus. Todos os direitos reservados.</p>
+            <div class="flex items-center gap-5">
+                <a href="termos.html" class="hover:text-white transition-colors underline underline-offset-2">Termos e Condições</a>
+                <a href="privacidade.html" class="hover:text-white transition-colors underline underline-offset-2">Política de Privacidade</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

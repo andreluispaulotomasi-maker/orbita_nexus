@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Como a Orbita Nexus trata dados pessoais, conforme a LGPD.">
+    <title>Política de Privacidade — ORBITA NEXUS</title>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#131B23',
+                            card: '#1B2733',
+                            navy: '#253542',
+                            coral: '#DD7410',
+                            coralHover: '#C4650C',
+                            cyan: '#E2A820',
+                            purple: '#8FA3B5',
+                            green: '#F2B84B',
+                            grayText: '#A9B4BF'
+                        },
+                        wa: '#00E676'
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+                    },
+                    boxShadow: {
+                        'glow-coral': '0 0 35px -5px rgba(221, 116, 16, 0.35)',
+                        'glow-cyan': '0 0 35px -5px rgba(226, 168, 32, 0.3)',
+                        'glow-purple': '0 0 35px -5px rgba(143, 163, 181, 0.25)'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom animations & fine tuning */
+        body {
+            background-color: #131B23;
+            color: #FFFFFF;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .glass-card {
+            background: rgba(27, 39, 51, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card-hover:hover {
+            border-color: rgba(221, 116, 16, 0.45);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px -10px rgba(221, 116, 16, 0.2);
+        }
+
+        .gradient-text-coral {
+            background: linear-gradient(135deg, #FFFFFF 0%, #DD7410 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gradient-text-cyan {
+            background: linear-gradient(135deg, #FFFFFF 30%, #E2A820 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Pulse glow animation */
+        @keyframes pulseGlow {
+            0%, 100% { opacity: 0.4; transform: scale(1); }
+            50% { opacity: 0.7; transform: scale(1.08); }
+        }
+
+        .animate-pulse-glow {
+            animation: pulseGlow 8s infinite ease-in-out;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #131B23;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #253542;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #DD7410;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-coral selection:text-brand-dark relative">
+    <header class="sticky top-0 z-50 backdrop-blur-xl bg-brand-dark/80 border-b border-white/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-cyan to-brand-coral flex items-center justify-center text-white shadow-glow-coral group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-network-wired text-lg"></i>
+                </div>
+                <span class="font-extrabold text-xl tracking-wider text-white">ORBITA<span class="text-brand-coral">NEXUS</span></span>
+            </a>
+            <a href="index.html" class="text-sm font-medium text-brand-grayText hover:text-white transition-colors flex items-center gap-2"><i class="fa-solid fa-arrow-left"></i> Voltar ao site</a>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 py-12 md:py-16">
+        <h1 class="text-3xl md:text-4xl font-extrabold text-white">Política de Privacidade</h1>
+        <p class="mt-2 text-sm text-brand-grayText">Última atualização: 22 de dezembro de 2026</p>
+        <div class="mt-10 space-y-8 text-brand-grayText leading-relaxed [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-white [&_h2]:mb-3 [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-1.5 [&_a]:text-brand-cyan [&_a]:underline [&_strong]:text-white">
+
+            <section><p>Esta Política explica, de forma simples, como a <strong>Orbita Nexus</strong> trata os dados pessoais de quem visita este site ou entra em contato conosco, de acordo com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 – LGPD).</p></section>
+
+            <section><h2>1. Quem é o responsável</h2>
+            <p>A Orbita Nexus é a controladora dos dados tratados neste site. Para qualquer assunto sobre privacidade, fale conosco pelo <a href="https://wa.me/5554920008920?text=Gostaria%20de%20conversar%20sobre%20as%20solu%C3%A7%C3%B5es%20da%20Orbita%20Nexus" target="_blank" rel="noopener noreferrer">WhatsApp +55 54 92000-8920</a>.</p></section>
+
+            <section><h2>2. Quais dados coletamos</h2>
+            <ul>
+                <li><strong>Dados que você nos envia:</strong> quando você nos chama pelo WhatsApp, recebemos seu nome, número de telefone e o conteúdo das mensagens que você enviar.</li>
+                <li><strong>Dados técnicos de navegação:</strong> endereço IP, tipo de navegador, dispositivo e data/hora de acesso, registrados de forma automática pelos serviços que hospedam e entregam o site.</li>
+                <li><strong>Sua escolha de cookies:</strong> guardamos no seu navegador apenas a preferência que você indicou no aviso de cookies.</li>
+            </ul>
+            <p>O site não possui formulário de cadastro e não coleta dados sensíveis.</p></section>
+
+            <section><h2>3. Para que usamos os dados</h2>
+            <ul>
+                <li>Responder suas mensagens e entender a sua necessidade;</li>
+                <li>Elaborar propostas e prestar os serviços que você contratar;</li>
+                <li>Manter o site seguro e funcionando;</li>
+                <li>Cumprir obrigações legais e regulatórias;</li>
+                <li>Melhorar o site, apenas com cookies de medição e somente se você autorizar.</li>
+            </ul></section>
+
+            <section><h2>4. Bases legais</h2>
+            <p>Tratamos seus dados com base em: <strong>execução de contrato ou de procedimentos preliminares</strong> a pedido seu (art. 7º, V); <strong>legítimo interesse</strong>, para segurança e funcionamento do site (art. 7º, IX); <strong>cumprimento de obrigação legal</strong> (art. 7º, II); e <strong>consentimento</strong>, para cookies não essenciais (art. 7º, I), que você pode retirar a qualquer momento.</p></section>
+
+            <section><h2>5. Cookies</h2>
+            <p>Usamos cookies e tecnologias semelhantes. Os <strong>essenciais</strong> permitem que o site funcione e guardam sua escolha de privacidade. Os de <strong>medição</strong>, se forem usados, só são ativados se você clicar em &ldquo;Aceitar todos&rdquo;. Você pode mudar sua escolha quando quiser, em &ldquo;Preferências de cookies&rdquo;, no rodapé do site, e também apagar os dados do site nas configurações do seu navegador.</p></section>
+
+            <section><h2>6. Com quem compartilhamos</h2>
+            <p>Não vendemos seus dados. Eles podem ser tratados por empresas que nos prestam serviços necessários ao site e ao atendimento:</p>
+            <ul>
+                <li><strong>WhatsApp (Meta):</strong> comunicação com você quando você nos chama por lá;</li>
+                <li><strong>Netlify:</strong> hospedagem do site;</li>
+                <li><strong>Google Fonts:</strong> entrega das fontes de texto, o que pode envolver o seu endereço IP;</li>
+                <li><strong>Autoridades públicas:</strong> quando houver obrigação legal ou ordem judicial.</li>
+            </ul>
+            <p>Alguns desses prestadores estão no exterior. Nesses casos, a transferência internacional ocorre com base nas hipóteses previstas no art. 33 da LGPD.</p></section>
+
+            <section><h2>7. Por quanto tempo guardamos</h2>
+            <p>Mantemos os dados pelo tempo necessário para as finalidades acima e para cumprir obrigações legais. Conversas sem desdobramento comercial são eliminadas ou anonimizadas em prazo razoável, e você pode pedir a exclusão antes disso, respeitados os casos em que a lei exige a guarda.</p></section>
+
+            <section><h2>8. Seus direitos</h2>
+            <p>Nos termos do art. 18 da LGPD, você pode pedir, a qualquer momento:</p>
+            <ul>
+                <li>confirmação de que tratamos seus dados e acesso a eles;</li>
+                <li>correção de dados incompletos, inexatos ou desatualizados;</li>
+                <li>anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desconformidade;</li>
+                <li>portabilidade dos dados;</li>
+                <li>informação sobre com quem compartilhamos seus dados;</li>
+                <li>revogação do consentimento e eliminação dos dados tratados com base nele;</li>
+                <li>revisão de decisões tomadas apenas de forma automatizada.</li>
+            </ul>
+            <p>Para exercer qualquer direito, fale conosco pelo WhatsApp informado acima. Você também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD).</p></section>
+
+            <section><h2>9. Segurança</h2>
+            <p>Adotamos medidas técnicas e organizacionais razoáveis para proteger seus dados, como conexão segura (HTTPS) e acesso restrito às informações. Nenhum sistema é totalmente imune a riscos, mas, em caso de incidente relevante, comunicaremos você e a ANPD conforme a lei.</p></section>
+
+            <section><h2>10. Alterações desta Política</h2>
+            <p>Podemos atualizar esta Política para refletir mudanças no site ou na lei. A data da última atualização fica sempre indicada no topo desta página.</p></section>
+
+        </div>
+    </main>
+
+    <footer class="bg-brand-dark border-t border-white/5 py-8 text-xs text-brand-grayText">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 Orbita Nexus. Todos os direitos reservados.</p>
+            <div class="flex items-center gap-5">
+                <a href="termos.html" class="hover:text-white transition-colors underline underline-offset-2">Termos e Condições</a>
+                <a href="privacidade.html" class="hover:text-white transition-colors underline underline-offset-2">Política de Privacidade</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
